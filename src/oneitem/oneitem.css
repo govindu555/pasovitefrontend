@@ -1,0 +1,25 @@
+.oneitemmain{
+    width: 70vw;
+    background-color: rgb(243, 243, 243);
+    display: flex;
+    justify-content:space-around;
+    border-radius: 20px;
+}
+
+.oneitemimage{
+    width: 350px;
+    height: 370px;
+    margin-left: 10px;
+}
+
+.oneitembtn{
+    width: 150px;
+    height: 40px;
+    margin-left: 20px;
+    background-color:antiquewhite;
+}
+
+.final{
+    color: green;
+    font-size: 20px;
+}

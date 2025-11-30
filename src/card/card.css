@@ -1,0 +1,32 @@
+.cardpart{
+    display: flex;
+    background-color: rgb(242, 242, 242);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.cardmain{
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+}
+
+.cardimg{
+    width: 150px;
+    height: 150px;
+}
+
+.cardhead{
+    font-size: 15px;
+}
+
+.carddelete{
+    color: red;
+    margin-left: 10px;
+}
+
+.cardbtn{
+    width: 150px;
+    height: 40px;
+    background-color: blueviolet;
+}
